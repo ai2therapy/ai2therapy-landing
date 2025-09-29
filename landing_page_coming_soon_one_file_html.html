@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>We’re Coming Soon — Life Passenger</title>
+  <meta name="description" content="Life Passenger — a radical, honest journey through shadow, healing and power. Coming soon." />
+  <meta property="og:title" content="We’re Coming Soon — Life Passenger" />
+  <meta property="og:description" content="A radical, honest journey through shadow, healing and power. Coming soon." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f1a;         /* deep space */
+      --card:#111726;       /* card bg */
+      --acc:#4af2a1;        /* accent mint */
+      --muted:#9aa4b2;      /* muted text */
+      --ring:#23314d;       /* outlines */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;
+      background: radial-gradient(1200px 600px at 80% 10%, rgba(74,242,161,.12), transparent 60%),
+                  radial-gradient(800px 400px at 10% 90%, rgba(74,242,161,.09), transparent 60%),
+                  var(--bg);
+      color:#fff; display:flex; align-items:center; justify-content:center; padding:32px;
+    }
+    .wrap{width:min(1080px,100%);}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border:1px solid var(--ring); border-radius:22px; overflow:hidden;
+      box-shadow:0 20px 60px rgba(0,0,0,.45);
+    }
+    header{display:flex; align-items:center; gap:14px; padding:20px 22px; border-bottom:1px solid var(--ring);}
+    .logo{display:grid; place-items:center; width:38px; height:38px; border-radius:10px; background:conic-gradient(from 210deg, var(--acc), #7cf6c4 40%, #1ad98a 70%, #0fd07d);
+      box-shadow:inset 0 0 18px rgba(11,15,26,.25), 0 10px 30px rgba(74,242,161,.25);}
+    .logo span{font-weight:900; color:#052a1d}
+    .brand{font-weight:800; letter-spacing:.4px}
+    .hero{display:grid; grid-template-columns:1.15fr .85fr; gap:32px; padding:38px;}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}}
+    h1{font-size:clamp(30px,4.2vw,52px); line-height:1.05; margin:0 0 12px}
+    .kicker{color:var(--acc); font-weight:700; letter-spacing:.14em; text-transform:uppercase; font-size:12px}
+    p.lead{color:#d4d9e3; font-size:clamp(16px,1.4vw,18px); line-height:1.65; margin:14px 0 22px}
+    .cta{display:flex; gap:10px; align-items:center; flex-wrap:wrap}
+    input[type=email]{
+      width:min(420px,100%); padding:14px 14px; border-radius:12px; border:1px solid var(--ring); background:#0c1322; color:#fff;
+      outline:none; transition:.2s border-color, .2s box-shadow;
+    }
+    input[type=email]:focus{border-color:var(--acc); box-shadow:0 0 0 4px rgba(74,242,161,.16)}
+    button{
+      padding:14px 18px; border-radius:12px; border:0; background:var(--acc); color:#052a1d; font-weight:800; cursor:pointer;
+      letter-spacing:.02em; box-shadow:0 12px 30px rgba(74,242,161,.28); transition:transform .08s ease;
+    }
+    button:active{transform:translateY(1px)}
+    .meta{display:flex; gap:18px; align-items:center; color:var(--muted); font-size:14px; margin-top:10px}
+    .badge{padding:6px 10px; background:#0c1322; border:1px solid var(--ring); border-radius:999px; color:#c7cfdb; font-weight:600}
+    .panel{background:rgba(3,6,12,.45); border:1px dashed var(--ring); border-radius:16px; padding:18px; color:#b6c0ce}
+    .count{display:flex; gap:12px; margin:10px 0}
+    .tick{display:grid; place-items:center; width:72px; aspect-ratio:1/1; background:#0c1322; border:1px solid var(--ring); border-radius:14px; font-weight:800; font-size:20px}
+    footer{padding:18px 22px; border-top:1px solid var(--ring); display:flex; justify-content:space-between; color:var(--muted); font-size:13px}
+    a{color:#cfe8ff; text-decoration:none}
+    .social{display:flex; gap:14px}
+    .social a{opacity:.85}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="logo" aria-hidden="true"><span>LP</span></div>
+        <div>
+          <div class="brand">Life Passenger</div>
+          <div style="color:var(--muted); font-size:12px">by <strong>[Your Name]</strong></div>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div>
+          <div class="kicker">We’re coming soon</div>
+          <h1>Radically honest. Unapologetically alive.</h1>
+          <p class="lead">A book‑saga about cutting toxic ties, walking through shadow, and choosing power. Crafted with human grit and AI clarity. If you feel the pull — you’re already part of it.</p>
+
+          <form class="cta" action="https://formspree.io/f/your-id" method="POST">
+            <input name="email" type="email" placeholder="Enter your email for launch updates" required />
+            <button type="submit">Notify me</button>
+          </form>
+          <div class="meta">
+            <span class="badge">English + Polish</span>
+            <span>Launch window: <strong>Q4</strong></span>
+          </div>
+        </div>
+
+        <div class="panel" aria-live="polite">
+          <div style="font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#c7cfdb;">Next reveal in</div>
+          <div class="count" id="countdown">
+            <div class="tick" data-val="days">00</div>
+            <div class="tick" data-val="hours">00</div>
+            <div class="tick" data-val="mins">00</div>
+            <div class="tick" data-val="secs">00</div>
+          </div>
+          <div style="font-size:14px; color:#9aa4b2">Sneak peeks, cover art, and the first chapters are on the way. Stay close.</div>
+        </div>
+      </section>
+
+      <footer>
+        <div>© <span id="y"></span> Life Passenger. All rights reserved.</div>
+        <nav class="social">
+          <!-- Replace with your real links -->
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Substack">Substack</a>
+        </nav>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Copyright year
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Simple countdown (set your target date/time below)
+    const target = new Date();
+    target.setDate(target.getDate() + 21); // 21-day teaser — adjust as needed
+
+    const el = {
+      days:  document.querySelector('.tick[data-val="days"]'),
+      hours: document.querySelector('.tick[data-val="hours"]'),
+      mins:  document.querySelector('.tick[data-val="mins"]'),
+      secs:  document.querySelector('.tick[data-val="secs"]'),
+    };
+
+    const pad = n => String(n).padStart(2,'0');
+
+    function tick(){
+      const now = new Date();
+      let s = Math.max(0, Math.floor((target - now)/1000));
+      const d = Math.floor(s/86400); s -= d*86400;
+      const h = Math.floor(s/3600);  s -= h*3600;
+      const m = Math.floor(s/60);    s -= m*60;
+      el.days.textContent = pad(d);
+      el.hours.textContent = pad(h);
+      el.mins.textContent = pad(m);
+      el.secs.textContent = pad(s);
+    }
+    tick();
+    setInterval(tick, 1000);
+  </script>
+</body>
+</html>
